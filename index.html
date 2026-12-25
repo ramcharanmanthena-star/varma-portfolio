@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VARMA — Cinematic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Top Navigation -->
+  <header class="top-nav" id="topNav">
+    <a href="#home" class="brand-mark" aria-label="Varma Home">VARMA</a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+      <a href="#home" class="nav-link active" data-section="home">HOME</a>
+      <a href="#timeline" class="nav-link" data-section="timeline">TIMELINE</a>
+      <a href="#projects" class="nav-link" data-section="projects">PROJECTS</a>
+      <a href="#showcase" class="nav-link" data-section="showcase">SHOWCASE</a>
+    </nav>
+
+    <div class="nav-controls">
+      <button type="button" class="tour-btn" id="tourToggle" aria-pressed="false" title="Play cinematic walkthrough">
+        <span class="tour-dot" aria-hidden="true"></span>
+        <span id="tourLabel">REEL TOUR</span>
+      </button>
+      <span class="chapter-pill" id="chapterIndicator">01 / 04</span>
+      <button type="button" class="menu-btn" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#home" class="mobile-link" data-section="home">01 · HOME</a>
+    <a href="#timeline" class="mobile-link" data-section="timeline">02 · TIMELINE</a>
+    <a href="#projects" class="mobile-link" data-section="projects">03 · PROJECTS</a>
+    <a href="#showcase" class="mobile-link" data-section="showcase">04 · SHOWCASE</a>
+  </div>
+
+  <main>
+    <!-- =====================================================
+         SECTION 1: HERO (Poster Typography + Layered Portrait)
+         ===================================================== -->
+    <section class="scene scene-hero" id="home" data-index="01">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="scanline-overlay" aria-hidden="true"></div>
+
+      <!-- Edge Chevron Rails (Left & Right) -->
+      <div class="edge-chevrons edge-left" aria-hidden="true">
+        <span>&#9662;</span><span>&#9662;</span><span>&#9662;</span><span>&#9662;</span>
+        <span>&#9662;</span><span>&#9662;</span><span>&#9662;</span><span>&#9662;</span>
+      </div>
+      <div class="edge-chevrons edge-right" aria-hidden="true">
+        <span>&#9662;</span><span>&#9662;</span><span>&#9662;</span><span>&#9662;</span>
+        <span>&#9662;</span><span>&#9662;</span><span>&#9662;</span><span>&#9662;</span>
+      </div>
+
+      <div class="hero-stage">
+        <p class="hero-kicker">WELCOME TO MY WORLD</p>
+
+        <!-- Giant Condensed Crimson Headline behind the portrait -->
+        <div class="hero-title-wrap" id="heroParallaxTitle">
+          <h1 class="hero-title" aria-label="VARMA">VARMA</h1>
+        </div>
+
+        <!-- Flanking Badge Pills -->
+        <div class="hero-badge badge-left">
+          <span class="badge-dot"></span>
+          <span>CS ENGINEER · VVIT</span>
+        </div>
+        <div class="hero-badge badge-right">
+          <span class="badge-dot"></span>
+          <span>WEB · JAVA · DSA</span>
+        </div>
+
+        <!-- Cutout Portrait Layered Over the Typography -->
+        <div class="hero-portrait-wrap" id="heroParallaxPortrait">
+          <img
+            src="assets/portrait-cutout.png"
+            alt="Varma portrait"
+            class="hero-portrait"
+            draggable="false"
+          />
+          <div class="portrait-floor-fade" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Bottom Metadata + Scroll Cue + Dot Grid -->
+      <div class="hero-footer">
+        <div class="hero-meta">
+          <span class="meta-label">RAM CHARAN MANTHENA</span>
+          <span class="meta-sep">//</span>
+          <span class="meta-sub">CAD-4 · BATCH 17</span>
+        </div>
+        <a href="#timeline" class="scroll-cue" aria-label="Scroll to Timeline">
+          <span>EXPLORE CHAPTERS</span>
+          <span class="scroll-arrow">&#8595;</span>
+        </a>
+        <div class="dot-grid" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2: A JOURNEY THROUGH TIME (Interactive Timeline)
+         ===================================================== -->
+    <section class="scene scene-timeline" id="timeline" data-index="02">
+      <div class="timeline-shell">
+        <div class="timeline-header">
+          <div class="timeline-heading-col">
+            <span class="section-tag">CHAPTER 02 // EVOLUTION</span>
+            <h2 class="display-stack">
+              <span>A JOURNEY</span>
+              <span>THROUGH</span>
+              <span class="accent-red">TIME</span>
+            </h2>
+            <p class="section-copy">
+              Every year marks a sharper leap in engineering craft—from core computer science fundamentals and Java systems to full-stack web deployments.
+            </p>
+          </div>
+
+          <div class="timeline-active-panel" id="timelineActivePanel" aria-live="polite">
+            <div class="active-panel-top">
+              <span class="active-year-badge" id="activeYearBadge">2025</span>
+              <span class="active-phase-tag" id="activePhaseTag">BREAKTHROUGH YEAR</span>
+            </div>
+            <h3 class="active-panel-title" id="activePanelTitle">Full-Stack &amp; Software Engineering</h3>
+            <p class="active-panel-desc" id="activePanelDesc">
+              Built end-to-end web architectures, object-oriented Java applications, and structured IEEE SRS documentation while pushing code to live cloud deployments.
+            </p>
+            <div class="active-tags" id="activePanelTags"></div>
+          </div>
+        </div>
+
+        <!-- Glowing Perspective Timeline Beam -->
+        <div class="timeline-track-wrap">
+          <div class="timeline-beam" aria-hidden="true"></div>
+          <div class="timeline-nodes" id="timelineNodes" role="tablist" aria-label="Career Timeline Years">
+            <!-- Rendered dynamically by script.js -->
+          </div>
+        </div>
+
+        <!-- Luminous Portal Spotlight Ring beneath the timeline -->
+        <div class="portal-stage" aria-hidden="true">
+          <div class="portal-ring outer"></div>
+          <div class="portal-ring mid"></div>
+          <div class="portal-ring inner"></div>
+          <div class="portal-core"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3: PROJECTS (3D Curved Amphitheatre Gallery)
+         ===================================================== -->
+    <section class="scene scene-projects" id="projects" data-index="03">
+      <div class="margin-index left-index" aria-hidden="true">
+        <span>01 // WEB</span>
+        <span>02 // JAVA</span>
+        <span>03 // DSA</span>
+        <span>04 // UI/UX</span>
+      </div>
+      <div class="margin-index right-index" aria-hidden="true">
+        <span>ARC 180&deg;</span>
+        <span>STAGE 03</span>
+        <span>LIVE BUILD</span>
+        <span>2026</span>
+      </div>
+
+      <div class="projects-shell">
+        <div class="projects-top-bar">
+          <div>
+            <span class="section-tag">CHAPTER 03 // SELECTED WORKS</span>
+            <h2 class="projects-heading">PROJECTS</h2>
+          </div>
+
+          <div class="projects-controls">
+            <div class="filter-pills" id="projectFilters" role="group" aria-label="Filter Projects">
+              <button type="button" class="filter-pill active" data-filter="all">ALL</button>
+              <button type="button" class="filter-pill" data-filter="web">WEB</button>
+              <button type="button" class="filter-pill" data-filter="java">JAVA</button>
+              <button type="button" class="filter-pill" data-filter="dsa">DSA &amp; LABS</button>
+            </div>
+            <div class="stage-arrows">
+              <button type="button" class="stage-arrow-btn" id="prevArcBtn" aria-label="Rotate gallery left">&#8592;</button>
+              <button type="button" class="stage-arrow-btn" id="nextArcBtn" aria-label="Rotate gallery right">&#8594;</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curved 3D Panoramic Amphitheatre -->
+        <div class="amphitheatre-viewport">
+          <div class="amphitheatre-grid" id="projectsGrid">
+            <!-- Rendered dynamically by script.js -->
+          </div>
+
+          <!-- Glowing Concentric Floor Rings -->
+          <div class="stage-floor" aria-hidden="true">
+            <div class="floor-ring r1"></div>
+            <div class="floor-ring r2"></div>
+            <div class="floor-ring r3"></div>
+            <div class="floor-silhouette"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 4: EDITORIAL SHOWCASE (Diagonal Cream / Red Split)
+         ===================================================== -->
+    <section class="scene scene-editorial" id="showcase" data-index="04">
+      <div class="diagonal-cream" aria-hidden="true"></div>
+      <div class="editorial-watermark" aria-hidden="true">RAM CHARAN</div>
+
+      <div class="editorial-shell">
+        <div class="editorial-left">
+          <span class="editorial-kicker">CHAPTER 04 // FINAL FRAME</span>
+          <h2 class="editorial-headline">
+            BUILT FOR<br />
+            <span>IMPACT.</span>
+          </h2>
+          <p class="editorial-copy">
+            Computer Science student at VVIT University focused on clean software architecture, modern web interfaces, and algorithmic problem solving. Open to collaborations, internships, and bold builds.
+          </p>
+
+          <div class="editorial-actions">
+            <button type="button" class="btn-solid-dark" id="copyEmailBtn">
+              COPY EMAIL
+            </button>
+            <a href="https://careercompass-j1zw.onrender.com/login/" target="_blank" rel="noopener noreferrer" class="btn-outline-dark">
+              VIEW CAREERCOMPASS &#8599;
+            </a>
+          </div>
+        </div>
+
+        <div class="editorial-center">
+          <div class="editorial-portrait-frame">
+            <img
+              src="assets/portrait-cutout.png"
+              alt="Varma editorial showcase"
+              class="editorial-portrait"
+              draggable="false"
+            />
+          </div>
+        </div>
+
+        <div class="editorial-right">
+          <div class="spec-card">
+            <span class="spec-label">IDENTITY</span>
+            <strong class="spec-val">Varma (Ram Charan Manthena)</strong>
+          </div>
+          <div class="spec-card">
+            <span class="spec-label">INSTITUTION</span>
+            <strong class="spec-val">VVIT University · CAD-4 · Batch 17</strong>
+          </div>
+          <div class="spec-card">
+            <span class="spec-label">CORE STACK</span>
+            <strong class="spec-val">HTML/CSS/JS · Core Java · C/C++ · DSA</strong>
+          </div>
+          <div class="spec-card">
+            <span class="spec-label">CONTACT</span>
+            <strong class="spec-val">ramcharanmanthena@gmail.com</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Narrow Dark Credits Footer Bar -->
+      <footer class="credits-bar">
+        <span>DIRECTED &amp; ENGINEERED BY VARMA</span>
+        <span>VVIT UNIVERSITY // ANDHRA PRADESH, INDIA</span>
+        <span>&copy; 2026 RAM CHARAN MANTHENA · ALL RIGHTS RESERVED</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">&times;</button>
+      <div class="modal-media-wrap">
+        <img id="modalImg" src="" alt="" class="modal-img" />
+        <span class="modal-badge" id="modalBadge">WEB</span>
+      </div>
+      <div class="modal-body">
+        <span class="modal-year" id="modalYear">2026</span>
+        <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-stack" id="modalStack"></div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
